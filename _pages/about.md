@@ -223,7 +223,7 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
 
 <div class="feature-item">
   <div class="feature-thumb">
-    <span class="venue-badge">TNSE</span>
+    <span class="venue-badge">ICLR</span>
     <img src="/images/publications/mot.png" alt="MOT">
   </div>
   <div class="feature-content">
