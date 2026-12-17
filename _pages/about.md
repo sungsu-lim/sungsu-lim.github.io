@@ -179,11 +179,12 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
 
 
 # 🔥 News
+- **2026.12** · Our paper on KV cache translation across heterogeneous LLMs was accepted to [ICLR 2027](https://iclr.cc/Conferences/2027).
+- **2026.12** · Our paper on traffic forecasting robust to aperiodicity was presented at [NeurIPS 2026](https://neurips.cc/Conferences/2026).
 - **2026.11** · Our paper on learning for heterogeneous graphs was accepted to [IEEE TNSE](https://www.comsoc.org/publications/journals/ieee-tnse) (SCIE, JCR Top 3%).
 - **2026.11** · Our paper on retrieval strategies for GraphRAG was accepted to [EACL 2027 Findings](https://2027.eacl.org/).
+- **2026.11** · Our paper on few-shot node classification on text-attributed graphs was presented at [CIKM 2026](https://cikm2026.diag.uniroma1.it/).
 - **2026.11** · Our paper on structural clustering for weighted networks was accepted to [WSDM 2027](https://www.wsdm-conference.org/2027/).
-- **2026.09** · Our paper on traffic forecasting robust to aperiodicity was accepted to [NeurIPS 2026](https://neurips.cc/Conferences/2026).
-- **2026.08** · Our paper on few-shot node classification on text-attributed graphs was accepted to [CIKM 2026](https://cikm2026.diag.uniroma1.it/).
 - **2026.07** · Our paper on quantile-free uncertainty quantification for GNNs was presented at [ICML 2026](https://icml.cc/Conferences/2026).
 
 <details class="news-more">
@@ -219,6 +220,27 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
 <span class='anchor' id='publications'></span>
 
 # 📝 Recent Publications
+
+<div class="feature-item">
+  <div class="feature-thumb">
+    <span class="venue-badge">ICLR</span>
+    <svg viewBox="0 0 180 125" width="100%" height="125" role="img" aria-label="KV cache translation between two LLMs">
+      <rect x="0.5" y="0.5" width="179" height="124" rx="5" fill="#fff" stroke="#e5e8eb"/>
+      <path d="M24 45h36M24 56h36M24 67h36M24 78h36" stroke="#3976ae" stroke-width="8" stroke-dasharray="10 3"/>
+      <path d="M118 46h40M118 61h40M118 76h40" stroke="#23958d" stroke-width="11" stroke-dasharray="6 2"/>
+      <path d="M72 62h34m-7-7 7 7-7 7" stroke="#234f73" stroke-width="2.5" fill="none"/>
+      <g fill="#234f73" font-family="sans-serif" font-size="11" text-anchor="middle">
+        <text x="42" y="101">LLM A</text>
+        <text x="138" y="101">LLM B</text>
+      </g>
+    </svg>
+  </div>
+  <div class="feature-content">
+    <h3>KV Cache Translation across Heterogeneous Large Language Models</h3>
+    <p>Jin-woo Lee, Minkyung Song, Junghyun Oh, Seunghoon Han, Gwangseon Jang, Soyoung Park, and <strong>Sungsu Lim</strong>*</p>
+    <p><em>ICLR 2027</em> · <a href="https://arxiv.org/abs/2607.28979">Regular Paper</a> · Acceptance Rate: ~24%</p>
+  </div>
+</div>
 
 <div class="feature-item">
   <div class="feature-thumb">
@@ -325,6 +347,7 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
   <li><em>2014</em>: KT ICT Award, Big Data Analysis Contest (Big Contest)</li>
   <li><em>2012</em>: Nomination Award, Microsoft Research Asia Fellowship</li>
   <li><em>2012</em>: Honorable Mention, Samsung Humantech Paper Award</li>
+  <li><em>2011</em>: Outstanding Teaching Assistant Award, KAIST Math</li>
 </ul></details>
 
 
@@ -365,18 +388,16 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
 # 🎓 Teaching @ CNU
 
 - Graduate: Machine Learning with Graphs, Lightweight Deep Learning, Topics in Data Mining, Advanced Algorithms, etc.
-
 - Undergraduate: Deep Learning, Data Science, Math for AI, Numerical Analysis, Linear Algebra, Discrete Math, etc.
 
 
 # 🤝 Professional Service
 
 - Organizing Committee: [KDD 2026](https://kdd2026.kdd.org/acm-kdd-2026-organizing-committee/) (Poster Chair), [BigComp 2027](https://bigcomp2027-website.pages.dev/organization/) (Social Media Chair), [KCC 2026](https://www.kiise.or.kr/conference/main/getContent.do?CC=kcc&CS=2026&content_no=2417&PARENT_ID=010100), [KCC 2022](https://www.kiise.or.kr/conference/main/getContent.do?CC=kcc&CS=2022&content_no=1525&PARENT_ID=010700), etc.
-- Program Committee: WSDM (Area Chair), AAAI, SIGIR, CIKM, DASFAA, PAKDD, ECAI, BigData, BigComp, KSC, KSIAM Spring/Fall, etc.
+- Program Committee: WSDM (Area Chair), AAAI, IJCAI, SIGIR, CIKM, DASFAA, PAKDD, ECAI, BigData, BigComp, KSC, KSIAM Spring/Fall, etc.
 - Editorial Board Member: Frontiers in Big Data, Journal of KIISE, Communications of KIISE, etc.
 - Reviewer: Proceedings of the IEEE, IEEE TKDE, VLDB Journal, Information Sciences, ML/CV/NLP Conferences, etc.
 - Advisory Board Member: [Daejeon AI Innovation Strategy](https://n.news.naver.com/article/056/0012255252?sid=102), Ministry of Data and Statistics, KISTI DataON, etc.
-
 
 
 # 🎤 Invited Talks
