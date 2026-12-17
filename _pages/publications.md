@@ -985,7 +985,7 @@ author_profile: true
 
 <div class="pub-authors"><span class="advisee">Hyewon Lee</span>†, <span class="advisee">Minkyung Song</span>†, <span class="advisee">Junghyun Oh</span>, <span class="advisee">Seunghoon Han</span>, and <span class="me">Sungsu Lim</span>*</div>
 
-<div class="pub-venue">CIKM 2025 Workshop on RDGenAI · ScienceON AI Challenge, 2nd Place</div>
+<div class="pub-venue">CIKM 2025 Workshop on RDGenAI · 🏆 ScienceON AI Challenge, 2nd Place</div>
 
 </div>
 
