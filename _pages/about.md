@@ -395,7 +395,7 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
 
 # 🎤 Invited Talks
 
-- *2026*: Graph Learning: Representation, Recommendation, Reasoning, and Reliability, KSC Workshop
+- *2026*: Graph Learning: Representation, Recommendation, Reasoning, and Reliability, KSC Data Society Workshop
 - *2026*: Graph Learning: Representation, Recommendation, Reasoning, and Reliability, UNIST CSE
 - *2026*: The Current State of AI, Daejeon Metropolitan Council
 - *2026*: Generative & Trustworthy AI, Chungnam National University Hospital
