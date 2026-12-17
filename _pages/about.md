@@ -223,17 +223,8 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
 
 <div class="feature-item">
   <div class="feature-thumb">
-    <span class="venue-badge">ICLR</span>
-    <svg viewBox="0 0 180 125" width="100%" height="125" role="img" aria-label="KV cache translation between two LLMs">
-      <rect x="0.5" y="0.5" width="179" height="124" rx="5" fill="#fff" stroke="#e5e8eb"/>
-      <path d="M24 45h36M24 56h36M24 67h36M24 78h36" stroke="#3976ae" stroke-width="8" stroke-dasharray="10 3"/>
-      <path d="M118 46h40M118 61h40M118 76h40" stroke="#23958d" stroke-width="11" stroke-dasharray="6 2"/>
-      <path d="M72 62h34m-7-7 7 7-7 7" stroke="#234f73" stroke-width="2.5" fill="none"/>
-      <g fill="#234f73" font-family="sans-serif" font-size="11" text-anchor="middle">
-        <text x="42" y="101">LLM A</text>
-        <text x="138" y="101">LLM B</text>
-      </g>
-    </svg>
+    <span class="venue-badge">TNSE</span>
+    <img src="/images/publications/mot.png" alt="MOT">
   </div>
   <div class="feature-content">
     <h3>KV Cache Translation across Heterogeneous Large Language Models</h3>
