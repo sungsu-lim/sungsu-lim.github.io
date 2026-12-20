@@ -180,7 +180,7 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
 
 # 🔥 News
 - **2026.12** · I am honored to receive the [2026 KIISE/IEEE-CS Young Computer Researcher Award](https://www.kiise.or.kr/academy/main/getContent.fa?content_no=79&MENU_ID=060700#none).
-- **2026.12** · Five short papers on GraphRAG, recommendation, and graph mining were accepted to [WSDM 2027](https://www.wsdm-conference.org/2027/).
+- **2026.12** · Five short papers on GraphRAG, recommendation, clustering, and anomaly detection were accepted to [WSDM 2027](https://www.wsdm-conference.org/2027/).
 - **2026.12** · Our paper on KV cache translation across heterogeneous LLMs was accepted to [ICLR 2027](https://iclr.cc/Conferences/2027).
 - **2026.12** · Our paper on traffic forecasting robust to aperiodicity was presented at [NeurIPS 2026](https://neurips.cc/Conferences/2026).
 - **2026.11** · Our paper on hyperbolic contrastive learning for heterogeneous graphs was accepted to [IEEE TNSE](https://www.comsoc.org/publications/journals/ieee-tnse) (SCIE, JCR Top 3%).
