@@ -303,7 +303,7 @@ author_profile: true
 
 <div class="pub-title">[C30] When More Evidence Hurts: Avoiding Over-Fusion in Hybrid Knowledge-Graph RAG</div>
 
-<div class="pub-authors"><span class="advisee">Jongmin Park</span> and <span class="me">Sungsu Lim</span>*</div>
+<div class="pub-authors"><span class="advisee">Hyewon Lee</span> and <span class="me">Sungsu Lim</span>*</div>
 
 <div class="pub-venue">WSDM 2027 · Short Paper · Acceptance Rate: 24.8%</div>
 
