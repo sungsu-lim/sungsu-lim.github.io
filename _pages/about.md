@@ -180,14 +180,15 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
 
 # 🔥 News
 - **2026.12** · I am honored to receive the [2026 KIISE/IEEE-CS Young Computer Researcher Award](https://www.kiise.or.kr/academy/main/getContent.fa?content_no=79&MENU_ID=060700#none).
+- **2026.12** · Five short papers on GraphRAG, recommendation, and graph mining were accepted to [WSDM 2027](https://www.wsdm-conference.org/2027/).
 - **2026.12** · Our paper on KV cache translation across heterogeneous LLMs was accepted to [ICLR 2027](https://iclr.cc/Conferences/2027).
 - **2026.12** · Our paper on traffic forecasting robust to aperiodicity was presented at [NeurIPS 2026](https://neurips.cc/Conferences/2026).
-- **2026.11** · Our paper on learning for heterogeneous graphs was accepted to [IEEE TNSE](https://www.comsoc.org/publications/journals/ieee-tnse) (SCIE, JCR Top 3%).
-- **2026.11** · Our paper on retrieval strategies for GraphRAG was accepted to [EACL 2027 Findings](https://2027.eacl.org/).
+- **2026.11** · Our paper on hyperbolic contrastive learning for heterogeneous graphs was accepted to [IEEE TNSE](https://www.comsoc.org/publications/journals/ieee-tnse) (SCIE, JCR Top 3%).
+- **2026.11** · Our short paper on retrieval strategies for GraphRAG was accepted to [EACL 2027 Findings](https://2027.eacl.org/).
 - **2026.11** · Our paper on structural clustering for weighted networks was accepted to [WSDM 2027](https://www.wsdm-conference.org/2027/).
-- **2026.11** · Our paper on few-shot node classification on text-attributed graphs was presented at [CIKM 2026](https://cikm2026.diag.uniroma1.it/).
+- **2026.11** · Our short paper on few-shot node classification on text-attributed graphs was presented at [CIKM 2026](https://cikm2026.diag.uniroma1.it/).
 - **2026.07** · Our paper on quantile-free uncertainty quantification for GNNs was presented at [ICML 2026](https://icml.cc/Conferences/2026).
-- **2026.07** · Two papers on reranking for GraphRAG and graph recommendation were presented at [SIGIR 2026](https://sigir2026.org/).
+- **2026.07** · Two short papers on reranking for GraphRAG and conformity-aware recommendation were presented at [SIGIR 2026](https://sigir2026.org/).
 
 <details class="news-more">
 <summary>
@@ -197,17 +198,16 @@ I received my Ph.D. in Data Science from KAIST, where I was advised by Prof. [Ja
 
 <ul>
   <li><strong>2026.03</strong> · Our paper on visual token pruning for multimodal LLMs was presented at <a href="https://wacv.thecvf.com/Conferences/2026">WACV 2026</a>.</li>
-  <li><strong>2026.02</strong> · Our paper on LLM-enhanced graph representation learning was presented at <a href="https://wsdm-conference.org/2026/">WSDM 2026</a>.</li>
+  <li><strong>2026.02</strong> · Our short paper on LLM-enhanced citation networks was presented at <a href="https://wsdm-conference.org/2026/">WSDM 2026</a>.</li>
   <li><strong>2026.01</strong> · Our paper on graph anomaly detection was published in <a href="https://www.sciencedirect.com/journal/expert-systems-with-applications">ESWA</a> (SCIE, JCR Top 6%).</li>
   <li><strong>2026.01</strong> · I am honored to receive the CNU President's Commendation for Outstanding Faculty Member.</li>
   <li><strong>2025.11</strong> · DILAB placed 4th and received a Special Award in the <a href="https://alibaba-international-cikm2025.github.io/">CIKM 2025 AnalytiCup Alibaba Challenge</a>.</li>
   <li><strong>2025.11</strong> · DILAB won 2nd Place in the <a href="https://cikm2025.org/program/workshops">ScienceON AI Challenge 2025</a>.</li>
-  <li><strong>2025.11</strong> · Two papers on fair graph learning and signed community detection were presented at <a href="https://cikm2025.org/">CIKM 2025</a>.</li>
+  <li><strong>2025.11</strong> · Two short papers on fair graph learning and signed community detection were presented at <a href="https://cikm2025.org/">CIKM 2025</a>.</li>
   <li><strong>2025.08</strong> · Our paper on LLM-powered image retrieval was published in <a href="https://www.sciencedirect.com/journal/expert-systems-with-applications">ESWA</a> (SCIE, JCR Top 6%).</li>
-  <li><strong>2025.06</strong> · Our paper on zero-shot industrial anomaly segmentation was presented at PAKDD 2025.</li>
-  <li><strong>2025.03</strong> · Our paper on in-context learning in text-attributed graphs was presented at EDBT 2025.</li>
+<li><strong>2025.06</strong> · Our paper on zero-shot industrial anomaly segmentation was presented at <a href="https://www.pakdd2025.org/">PAKDD 2025</a>.</li>
+  <li><strong>2025.03</strong> · Our paper on in-context learning in text-attributed graphs was presented at <a href="https://edbticdt2025.upc.edu/">EDBT 2025</a>.</li>
 </ul>
-
 </details>
 
 
