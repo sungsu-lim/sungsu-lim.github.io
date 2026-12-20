@@ -260,7 +260,7 @@ author_profile: true
 
 <div class="pub-item">
 
-<div class="pub-title">[C28] KV Cache Translation across Heterogeneous Large Language Models
+<div class="pub-title">[C33] KV Cache Translation across Heterogeneous Large Language Models
 </div>
 
 <div class="pub-authors"><span class="advisee">Jin-woo Lee</span>, <span class="advisee">Minkyung Song</span>, <span class="advisee">Junghyun Oh</span>, <span class="advisee">Seunghoon Han</span>, Gwangseon Jang, <span class="advisee">Soyoung Park</span>, and <span class="me">Sungsu Lim</span>*</div>
@@ -281,7 +281,7 @@ author_profile: true
 
 <div class="pub-item">
 
-<div class="pub-title">[C27] GRef-RAG: Is Broader Retrieval Always Better for GraphRAG?</div>
+<div class="pub-title">[C32] GRef-RAG: Is Broader Retrieval Always Better for GraphRAG?</div>
 
 <div class="pub-authors"><span class="advisee">Junghyun Oh</span>, <span class="advisee">Jin-woo Lee</span>*, and <span class="me">Sungsu Lim</span>*</div>
 
@@ -291,11 +291,61 @@ author_profile: true
 
 <div class="pub-item">
 
-<div class="pub-title">[C26] WSCAN++: Mutual-Support Structural Clustering for Weighted Networks</div>
+<div class="pub-title">[C31] WSCAN++: Mutual-Support Structural Clustering for Weighted Networks</div>
 
 <div class="pub-authors">Taejoon Han, Seungchan Choi, Hyewon Kim, Minseok Kim, Dahee Kim, Junghoon Kim*, <span class="me">Sungsu Lim</span>, and Seongil Wi</div>
 
 <div class="pub-venue">WSDM 2027 · Regular Paper · Acceptance Rate: 15.8%</div>
+
+</div>
+
+<div class="pub-item">
+
+<div class="pub-title">[C30] When More Evidence Hurts: Avoiding Over-Fusion in Hybrid Knowledge-Graph RAG</div>
+
+<div class="pub-authors"><span class="advisee">Jongmin Park</span> and <span class="me">Sungsu Lim</span>*</div>
+
+<div class="pub-venue">WSDM 2027 · Short Paper · Acceptance Rate: 24.8%</div>
+
+</div>
+
+<div class="pub-item">
+
+<div class="pub-title">[C29] SignShield: Protecting Every User Group from Unwanted Recommendations under Sparse Negative Feedback</div>
+
+<div class="pub-authors"><span class="advisee">Jongmin Park</span> and <span class="me">Sungsu Lim</span>*</div>
+
+<div class="pub-venue">WSDM 2027 · Short Paper · Acceptance Rate: 24.8%</div>
+
+</div>
+
+<div class="pub-item">
+
+<div class="pub-title">[C28] CLINK: Conformal Retrieval of Complete Reasoning Chains for Knowledge-Graph RAG</div>
+
+<div class="pub-authors"><span class="advisee">Soyoung Park</span> and <span class="me">Sungsu Lim</span>*</div>
+
+<div class="pub-venue">WSDM 2027 · Short Paper · Acceptance Rate: 24.8%</div>
+
+</div>
+
+<div class="pub-item">
+
+<div class="pub-title">[C27] Temper or Team? When Negative Edges Help Signed Community Detection</div>
+
+<div class="pub-authors"><span class="me">Sungsu Lim</span> and Junghoon Kim*</div>
+
+<div class="pub-venue">WSDM 2027 · Short Paper · Acceptance Rate: 24.8%</div>
+
+</div>
+
+<div class="pub-item">
+
+<div class="pub-title">[C26] Innocent Until Proven Anomalous: A Training-Free Conformal Jury for Graph-Level Anomaly Detection</div>
+
+<div class="pub-authors"><span class="me">Sungsu Lim</span> and Jungeun Kim*</div>
+
+<div class="pub-venue">WSDM 2027 · Short Paper · Acceptance Rate: 24.8%</div>
 
 </div>
 
